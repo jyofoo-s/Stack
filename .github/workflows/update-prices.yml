@@ -1,0 +1,76 @@
+name: Update SET26 prices
+
+on:
+  schedule:
+    # 11:00 UTC = 18:00 Asia/Bangkok, every day.
+    # Scheduled runs continue only Monday–Friday in Asia/Bangkok,
+    # the same weekday window as the Stock app (cron day-of-week 1-5).
+    - cron: '0 11 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, 'cursor/**']
+    paths:
+      - 'data/set26.json'
+      - 'scripts/fetch_prices.py'
+      - '.github/workflows/update-prices.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: set26-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Test merge rules
+        run: python3 -m unittest tests.test_merge tests.test_months -v
+
+      - name: Weekday gate
+        id: when
+        run: |
+          python3 - <<'PY'
+          import os
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          event = os.environ["GITHUB_EVENT_NAME"]
+          now = datetime.now(ZoneInfo("Asia/Bangkok"))
+          # Stock updates Monday–Friday only. Manual and push runs always proceed.
+          weekday = now.isoweekday() <= 5
+          run = event != "schedule" or weekday
+          print(f"{now.isoformat()} event={event} weekday={weekday} run={run}")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write("run=" + ("true" if run else "false") + "\n")
+          PY
+        env:
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+
+      - name: Fetch Yahoo prices
+        if: steps.when.outputs.run == 'true'
+        run: python3 scripts/fetch_prices.py
+
+      - name: Commit current month only
+        if: steps.when.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          month=$(python3 -c "from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo('Asia/Bangkok')).strftime('%Y-%m'))")
+          git add data/prices/manifest.json
+          if [ -f "data/prices/${month}.json" ]; then
+            git add "data/prices/${month}.json"
+          fi
+          if git diff --cached --quiet; then
+            echo "No price changes to commit"
+          else
+            git commit -m "Update SET26 prices for ${month}"
+            git push
+          fi

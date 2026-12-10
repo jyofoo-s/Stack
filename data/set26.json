@@ -1,0 +1,214 @@
+{
+  "index": "SET26",
+  "notes": "แก้รายชื่อในไฟล์นี้ไฟล์เดียว แล้วรัน workflow อัปเดตราคาอีกครั้ง ฟิลด์ yahoo คือทิกเกอร์ Yahoo Finance (ปกติ SYMBOL.BK). ชื่อและกลุ่มอุตสาหกรรมใช้ค่าเดียวกับรีโป Stock สำหรับหุ้นที่มีอยู่ในรายชื่อนั้น CPAXT ใช้กลุ่มพาณิชย์ (COMM / Commerce / พาณิชย์) แบบเดียวกับ CPALL",
+  "stocks": [
+    {
+      "symbol": "KBANK",
+      "name": "KASIKORNBANK PUBLIC COMPANY LIMITED",
+      "sector": "BANK",
+      "sector_en": "Banking",
+      "sector_th": "ธนาคาร",
+      "yahoo": "KBANK.BK"
+    },
+    {
+      "symbol": "KTB",
+      "name": "KRUNG THAI BANK PUBLIC COMPANY LIMITED",
+      "sector": "BANK",
+      "sector_en": "Banking",
+      "sector_th": "ธนาคาร",
+      "yahoo": "KTB.BK"
+    },
+    {
+      "symbol": "SCB",
+      "name": "SCB X PUBLIC COMPANY LIMITED",
+      "sector": "BANK",
+      "sector_en": "Banking",
+      "sector_th": "ธนาคาร",
+      "yahoo": "SCB.BK"
+    },
+    {
+      "symbol": "CPAXT",
+      "name": "CP AXTRA PUBLIC COMPANY LIMITED",
+      "sector": "COMM",
+      "sector_en": "Commerce",
+      "sector_th": "พาณิชย์",
+      "yahoo": "CPAXT.BK"
+    },
+    {
+      "symbol": "BJC",
+      "name": "BERLI JUCKER PUBLIC COMPANY LIMITED",
+      "sector": "COMM",
+      "sector_en": "Commerce",
+      "sector_th": "พาณิชย์",
+      "yahoo": "BJC.BK"
+    },
+    {
+      "symbol": "CPALL",
+      "name": "CP ALL PUBLIC COMPANY LIMITED",
+      "sector": "COMM",
+      "sector_en": "Commerce",
+      "sector_th": "พาณิชย์",
+      "yahoo": "CPALL.BK"
+    },
+    {
+      "symbol": "BGRIM",
+      "name": "B.GRIMM POWER PUBLIC COMPANY LIMITED",
+      "sector": "ENERG",
+      "sector_en": "Energy & Utilities",
+      "sector_th": "พลังงานและสาธารณูปโภค",
+      "yahoo": "BGRIM.BK"
+    },
+    {
+      "symbol": "EGCO",
+      "name": "ELECTRICITY GENERATING PUBLIC COMPANY LIMITED",
+      "sector": "ENERG",
+      "sector_en": "Energy & Utilities",
+      "sector_th": "พลังงานและสาธารณูปโภค",
+      "yahoo": "EGCO.BK"
+    },
+    {
+      "symbol": "GULF",
+      "name": "GULF DEVELOPMENT PUBLIC COMPANY LIMITED",
+      "sector": "ENERG",
+      "sector_en": "Energy & Utilities",
+      "sector_th": "พลังงานและสาธารณูปโภค",
+      "yahoo": "GULF.BK"
+    },
+    {
+      "symbol": "GPSC",
+      "name": "GLOBAL POWER SYNERGY PUBLIC COMPANY LIMITED",
+      "sector": "ENERG",
+      "sector_en": "Energy & Utilities",
+      "sector_th": "พลังงานและสาธารณูปโภค",
+      "yahoo": "GPSC.BK"
+    },
+    {
+      "symbol": "RATCH",
+      "name": "RATCH GROUP PUBLIC COMPANY LIMITED",
+      "sector": "ENERG",
+      "sector_en": "Energy & Utilities",
+      "sector_th": "พลังงานและสาธารณูปโภค",
+      "yahoo": "RATCH.BK"
+    },
+    {
+      "symbol": "AOT",
+      "name": "AIRPORTS OF THAILAND PUBLIC COMPANY LIMITED",
+      "sector": "TRANS",
+      "sector_en": "Transportation & Logistics",
+      "sector_th": "ขนส่งและโลจิสติกส์",
+      "yahoo": "AOT.BK"
+    },
+    {
+      "symbol": "CENTEL",
+      "name": "CENTRAL PLAZA HOTEL PUBLIC COMPANY LIMITED",
+      "sector": "TOURISM",
+      "sector_en": "Tourism & Leisure",
+      "sector_th": "ท่องเที่ยวและสันทนาการ",
+      "yahoo": "CENTEL.BK"
+    },
+    {
+      "symbol": "MINT",
+      "name": "MINOR INTERNATIONAL PUBLIC COMPANY LIMITED",
+      "sector": "TOURISM",
+      "sector_en": "Tourism & Leisure",
+      "sector_th": "ท่องเที่ยวและสันทนาการ",
+      "yahoo": "MINT.BK"
+    },
+    {
+      "symbol": "ERW",
+      "name": "THE ERAWAN GROUP PUBLIC COMPANY LIMITED",
+      "sector": "TOURISM",
+      "sector_en": "Tourism & Leisure",
+      "sector_th": "ท่องเที่ยวและสันทนาการ",
+      "yahoo": "ERW.BK"
+    },
+    {
+      "symbol": "KCE",
+      "name": "KCE ELECTRONICS PUBLIC COMPANY LIMITED",
+      "sector": "ETRON",
+      "sector_en": "Electronic Components",
+      "sector_th": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "yahoo": "KCE.BK"
+    },
+    {
+      "symbol": "DELTA",
+      "name": "DELTA ELECTRONICS (THAILAND) PUBLIC COMPANY LIMITED",
+      "sector": "ETRON",
+      "sector_en": "Electronic Components",
+      "sector_th": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "yahoo": "DELTA.BK"
+    },
+    {
+      "symbol": "HANA",
+      "name": "HANA MICROELECTRONICS PUBLIC COMPANY LIMITED",
+      "sector": "ETRON",
+      "sector_en": "Electronic Components",
+      "sector_th": "ชิ้นส่วนอิเล็กทรอนิกส์",
+      "yahoo": "HANA.BK"
+    },
+    {
+      "symbol": "WHA",
+      "name": "WHA CORPORATION PUBLIC COMPANY LIMITED",
+      "sector": "PROP",
+      "sector_en": "Property Development",
+      "sector_th": "พัฒนาอสังหาริมทรัพย์",
+      "yahoo": "WHA.BK"
+    },
+    {
+      "symbol": "AMATA",
+      "name": "AMATA CORPORATION PUBLIC COMPANY LIMITED",
+      "sector": "PROP",
+      "sector_en": "Property Development",
+      "sector_th": "พัฒนาอสังหาริมทรัพย์",
+      "yahoo": "AMATA.BK"
+    },
+    {
+      "symbol": "KTC",
+      "name": "KRUNGTHAI CARD PUBLIC COMPANY LIMITED",
+      "sector": "FIN",
+      "sector_en": "Finance & Securities",
+      "sector_th": "การเงินและหลักทรัพย์",
+      "yahoo": "KTC.BK"
+    },
+    {
+      "symbol": "MTC",
+      "name": "MUANGTHAI CAPITAL PUBLIC COMPANY LIMITED",
+      "sector": "FIN",
+      "sector_en": "Finance & Securities",
+      "sector_th": "การเงินและหลักทรัพย์",
+      "yahoo": "MTC.BK"
+    },
+    {
+      "symbol": "TRUE",
+      "name": "TRUE CORPORATION PUBLIC COMPANY LIMITED",
+      "sector": "ICT",
+      "sector_en": "Information & Communication Technology",
+      "sector_th": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "yahoo": "TRUE.BK"
+    },
+    {
+      "symbol": "ADVANC",
+      "name": "ADVANCED INFO SERVICE PUBLIC COMPANY LIMITED",
+      "sector": "ICT",
+      "sector_en": "Information & Communication Technology",
+      "sector_th": "เทคโนโลยีสารสนเทศและการสื่อสาร",
+      "yahoo": "ADVANC.BK"
+    },
+    {
+      "symbol": "TFG",
+      "name": "THAIFOODS GROUP PUBLIC COMPANY LIMITED",
+      "sector": "FOOD",
+      "sector_en": "Food & Beverage",
+      "sector_th": "อาหารและเครื่องดื่ม",
+      "yahoo": "TFG.BK"
+    },
+    {
+      "symbol": "CPF",
+      "name": "CHAROEN POKPHAND FOODS PUBLIC COMPANY LIMITED",
+      "sector": "FOOD",
+      "sector_en": "Food & Beverage",
+      "sector_th": "อาหารและเครื่องดื่ม",
+      "yahoo": "CPF.BK"
+    }
+  ]
+}

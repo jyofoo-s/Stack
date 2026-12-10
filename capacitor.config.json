@@ -1,0 +1,11 @@
+{
+  "appId": "com.jyofoo.set26analyzer",
+  "appName": "SET26 Analyzer",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
